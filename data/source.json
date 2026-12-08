@@ -1,0 +1,14 @@
+{
+  "dataset": "Online Retail",
+  "author": "Daqing Chen",
+  "year": 2015,
+  "doi": "10.24432/C5BW33",
+  "license": "CC BY 4.0",
+  "url": "https://archive.ics.uci.edu/static/public/352/data.csv",
+  "original_sha256": "a2f79bbdd4463df6db8a3f5a50b9c980ae8f645a370bf5e2c0d6097f9e817b05",
+  "selection": "positive quantity and price, whitespace and case normalized, deduplicated",
+  "unique_titles": 4007,
+  "sample_size": 800,
+  "sample_seed": 42,
+  "titles_sha256": "cf2b1eb6f0d4e426ca32f294f5e84cf03860fcfe05efcd525e6a413dc4ee471f"
+}
